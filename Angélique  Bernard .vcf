@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Apple Inc.//iPhone OS 26.3.1//EN
+N:Bernard ;Angélique ;;;
+FN:Angélique  Bernard 
+ORG:Directrice de la comptabilité et du contrôle de gestion - Gaéa Sécurité Nord;
+EMAIL;type=INTERNET;type=WORK;type=pref:abernard@groupe-gaea.com
+TEL;type=WORK;type=VOICE;type=pref:09 70 71 78 38
+TEL;type=CELL;type=VOICE:07 89 00 59 15
+item1.ADR;type=HOME;type=pref:;;350 rue des Clauwiers ;SECLIN;;59113;France
+item1.X-ABADR:fr
+item2.URL;type=pref:https://www.groupe-gaea.com/fr
+item2.X-ABLabel:_$!<HomePage>!$_
+END:VCARD
